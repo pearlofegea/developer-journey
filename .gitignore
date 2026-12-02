@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Java and Gradle
+.gradle/
+build/
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Exercism metadata
+.exercism/
+
+# Secrets
+.env
+.env.*
